@@ -1,0 +1,10 @@
+[2025-03-12 22:54:20] User -> District added ->admin@pds| Requested JSON -> {"name":"Testing"}
+[2025-03-12 22:55:00] User -> Flow added -> from:Dehradun toAlmoraadmin@pds| Requested JSON -> {"fromDistrict":"Dehradun","toDistrict":"Almora"}
+[2025-03-12 22:59:33] User -> Block Path ->admin@pds| Requested JSON -> {"fromDistrict":"Almora","toDistrict":"Rudraprayag"}
+[2025-03-12 23:01:19] User -> Block Path ->admin@pds| Requested JSON -> {"fromDistrict":"Almora","toDistrict":"Chamoli"}
+[2025-03-12 23:02:53] User -> Block Path ->admin@pds| Requested JSON -> {"fromDistrict":"Almora","toDistrict":"Testing"}
+[2025-03-12 23:06:35] User -> Block Path -> admin@pds | Requested JSON -> {"fromDistrict":"Almora","toDistrict":"Haridwar"}
+[2025-03-12 23:15:58] User -> District deleted -> admin@pds| Requested JSON
+-> {"uid":"67d1c3445d940"} | Testing
+[2025-03-12 23:29:52] User -> Block Path deleted -> admin@pds| Requested JSON
+-> {"uid":"DI_67d1c623e8de"} | 

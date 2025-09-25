@@ -1,0 +1,143 @@
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\a098e8ad57a3454b837b4ca77c45520f-pulp.lp' Clone_3 (V22.1.0.0) Tue May 21 15:59:43 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 108 rows and 3854 columns.
+Reduced LP has 645 rows, 21958 columns, and 43882 nonzeros.
+Presolve time = 0.03 sec. (17.09 ticks)
+
+Iteration log . . .
+Sifting iteration    1 [ 1063]:   Scaled infeas =          5290.368001
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\ab4ff1bdc9344e72aa778e6af6f318ca-pulp.lp' Clone_3 (V22.1.0.0) Tue May 21 16:04:10 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 108 rows and 3854 columns.
+Reduced LP has 645 rows, 21958 columns, and 43882 nonzeros.
+Presolve time = 0.03 sec. (17.09 ticks)
+
+Iteration log . . .
+Sifting iteration    1 [ 1063]:   Scaled infeas =          5290.368001
+Sifting iteration    2 [ 2063]:   Scaled infeas =             0.000000
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\fb2d78aa1d9841998661c556a6b838f4-pulp.lp' Clone_3 (V22.1.0.0) Tue May 21 16:08:31 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 108 rows and 3854 columns.
+Reduced LP has 645 rows, 21958 columns, and 43882 nonzeros.
+Presolve time = 0.03 sec. (17.09 ticks)
+
+Iteration log . . .
+Sifting iteration    1 [ 1063]:   Scaled infeas =          5290.368001
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\729e1f42b2e64c5591946ac2e86fe3ef-pulp.lp' Clone_3 (V22.1.0.0) Tue May 21 16:08:58 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 108 rows and 3854 columns.
+Reduced LP has 645 rows, 21958 columns, and 43882 nonzeros.
+Presolve time = 0.05 sec. (17.09 ticks)
+
+Iteration log . . .
+Sifting iteration    1 [ 1063]:   Scaled infeas =          5290.368001
+Sifting iteration    2 [ 2063]:   Scaled infeas =             0.000000
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\25ea9c8d157a4fc2b616c09c30956eb7-pulp.lp' Clone_3 (V22.1.0.0) Tue May 21 16:44:54 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 825 rows and 3888 columns.
+Reduced LP has 645 rows, 21924 columns, and 43848 nonzeros.
+Presolve time = 0.05 sec. (18.68 ticks)
+
+Iteration log . . .
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\50e643506eb44e9ba1e4cb2a2c69a13f-pulp.lp' Clone_3 (V22.1.0.0) Tue May 21 16:49:00 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 825 rows and 3888 columns.
+Reduced LP has 645 rows, 21924 columns, and 43848 nonzeros.
+Presolve time = 0.03 sec. (18.68 ticks)
+
+Iteration log . . .
+Sifting iteration    1 [ 1609]:   Scaled infeas =             0.000000
+Sifting iteration    2 [ 1630]:   Objective     =      52471788.247970
+Sifting iteration    3 [ 1613]:   Objective     =      52471788.037068
+
+Iteration log . . .
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\4e7bae93389f4a4c97d55a9441a9c0c5-pulp.lp' Clone_3 (V22.1.0.0) Tue May 21 16:51:08 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 825 rows and 3888 columns.
+Reduced LP has 645 rows, 21924 columns, and 43848 nonzeros.
+Presolve time = 0.05 sec. (18.68 ticks)
+
+Iteration log . . .
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\f63e8db6bcfd4ba99a1634a6dbaefe6d-pulp.lp' Clone_3 (V22.1.0.0) Wed May 22 15:50:13 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 825 rows and 3780 columns.
+Reduced LP has 644 rows, 21315 columns, and 42630 nonzeros.
+Presolve time = 0.05 sec. (18.17 ticks)
+
+Iteration log . . .
+Sifting iteration    1 [ 1609]:   Scaled infeas =             0.000000
+Sifting iteration    2 [ 1630]:   Objective     =      52471788.247970
+Sifting iteration    3 [ 1613]:   Objective     =      52471788.037068
+
+Iteration log . . .
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\ecace7c75b354beebe4f055a8dda3262-pulp.lp' Clone_3 (V22.1.1.0) Tue Jun  4 16:21:35 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 973 rows and 9280 columns.
+Reduced LP has 549 rows, 20360 columns, and 40720 nonzeros.
+Presolve time = 0.03 sec. (20.39 ticks)
+
+Iteration log . . .
+Sifting iteration    1 [ 1509]:   Scaled infeas =             0.000000
+Sifting iteration    2 [ 1549]:   Objective     =      84366987.531627
+Sifting iteration    3 [ 1525]:   Objective     =      84366987.216374
+
+Iteration log . . .
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\97af32ac6da34651a4644ac59b235673-pulp.lp' Clone_3 (V22.1.1.0) Tue Jun  4 16:25:08 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 973 rows and 9280 columns.
+Reduced LP has 549 rows, 20360 columns, and 40720 nonzeros.
+Presolve time = 0.03 sec. (20.39 ticks)
+
+Iteration log . . .
+Sifting iteration    1 [ 1509]:   Scaled infeas =             0.000000
+Sifting iteration    2 [ 1549]:   Objective     =      84366987.531627
+
+Dual simplex solved model.
+

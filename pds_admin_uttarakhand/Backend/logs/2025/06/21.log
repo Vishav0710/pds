@@ -1,0 +1,8 @@
+[2025-06-21 20:45:06] User -> Leg 2 Optimization Start Requested JSON -> ImmutableMultiDict([('month', 'june'), ('year', '2025'), ('type', 'inter'), ('applicable', 'sept'), ('username', 'admin@pds')])
+[2025-06-21 20:51:12] User -> Leg 2 Optimization Start Requested JSON -> ImmutableMultiDict([('month', 'june'), ('year', '2025'), ('type', 'inter'), ('applicable', 'sept'), ('username', 'admin@pds')])
+[2025-06-21 23:12:41] User -> Leg 2 Optimization Start Requested JSON -> ImmutableMultiDict([('month', 'june'), ('year', '2025'), ('type', 'inter'), ('applicable', 'sept'), ('username', 'admin@pds')])
+[2025-06-21 23:15:33] User -> Leg 2 Optimization Start Requested JSON -> ImmutableMultiDict([('month', 'june'), ('year', '2025'), ('type', 'inter'), ('applicable', 'sept'), ('username', 'admin@pds')])
+[2025-06-21 23:20:54] User -> Leg 2 Optimization Start Requested JSON -> ImmutableMultiDict([('month', 'june'), ('year', '2025'), ('type', 'inter'), ('applicable', 'sept'), ('username', 'admin@pds')])
+[2025-06-21 23:23:18] User -> Leg 1 Optimization Start Requested JSON -> ImmutableMultiDict([('month', 'june'), ('year', '2025'), ('type', 'inter'), ('applicable', 'sept'), ('username', 'admin@pds')])
+[2025-06-21 23:33:33] User -> Leg 1 Optimization Start Requested JSON -> ImmutableMultiDict([('month', 'june'), ('year', '2025'), ('type', 'inter'), ('applicable', 'sept'), ('username', 'admin@pds')])
+[2025-06-21 23:42:08] User -> Leg 1 Optimization Start Requested JSON -> ImmutableMultiDict([('month', 'june'), ('year', '2025'), ('type', 'inter'), ('applicable', 'sept'), ('username', 'admin@pds')])

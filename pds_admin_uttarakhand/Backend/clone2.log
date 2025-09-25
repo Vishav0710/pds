@@ -1,0 +1,863 @@
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\6\ffacbdcb39ce40a9a1ad509227b9fa9c-pulp.lp' Clone_2 (V22.1.0.0) Sun May 12 23:43:40 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 12211224 rows and 16191360 columns.
+All rows and columns eliminated.
+Presolve time = 12.45 sec. (8007.62 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\f086ad0c41b84985864b9c2e69a3ad36-pulp.lp' Clone_2 (V22.1.0.0) Mon May 20 11:29:37 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (1.55 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\14af95fbeb1c4d109dbe5ba849f8eadd-pulp.lp' Clone_2 (V22.1.0.0) Mon May 20 11:32:03 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.02 sec. (1.55 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\941af411ac7d4b09a48d0b55ae4229b1-pulp.lp' Clone_2 (V22.1.0.0) Mon May 20 11:34:47 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.02 sec. (1.55 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\ee477eacfff3482db96dba64e73b542a-pulp.lp' Clone_2 (V22.1.0.0) Mon May 20 11:38:20 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (1.55 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\7bd828e482524501a26416cb57148950-pulp.lp' Clone_2 (V22.1.0.0) Mon May 20 11:39:13 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (1.55 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\438381ce3e14489e94c27a960e11fe94-pulp.lp' Clone_2 (V22.1.0.0) Mon May 20 11:40:59 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (1.55 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\9d22d66fbf15428ba2a7c6d5654f004d-pulp.lp' Clone_2 (V22.1.0.0) Mon May 20 11:42:05 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (1.55 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\b467ce0c2ef9409cb7ade0470fcd9a93-pulp.lp' Clone_2 (V22.1.0.0) Mon May 20 11:43:30 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (1.55 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\ff793ad18b9f4e6eb6bf5541785c3450-pulp.lp' Clone_2 (V22.1.0.0) Mon May 20 12:23:58 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (1.55 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\5bdb23ca8c0245dfbeb9ef3b5ad7dd06-pulp.lp' Clone_2 (V22.1.0.0) Mon May 20 12:30:36 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.02 sec. (1.55 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2f6f92e16de743e282da5df821cf5e2a-pulp.lp' Clone_2 (V22.1.0.0) Mon May 20 12:35:52 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (1.55 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\9b1fc4014c5e42ae864c5e89b1b700e1-pulp.lp' Clone_2 (V22.1.0.0) Mon May 20 12:45:37 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 4016 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.02 sec. (1.91 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\c535315830c9430eb2b48d0934f272f2-pulp.lp' Clone_2 (V22.1.0.0) Mon May 20 12:46:14 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 4016 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.02 sec. (1.91 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\b50be3d8077349a8bb5a97126eece513-pulp.lp' Clone_2 (V22.1.0.0) Mon May 20 12:47:35 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 4016 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.02 sec. (1.91 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\94e618defe8649ffac21e670b7fe601b-pulp.lp' Clone_2 (V22.1.0.0) Mon May 20 16:23:18 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 4081812 rows and 8095680 columns.
+All rows and columns eliminated.
+Presolve time = 11.28 sec. (3270.77 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\a098e8ad57a3454b837b4ca77c45520f-pulp.lp' Clone_2 (V22.1.0.0) Tue May 21 15:59:43 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 108 rows and 3854 columns.
+Reduced LP has 645 rows, 21958 columns, and 43882 nonzeros.
+Presolve time = 0.05 sec. (17.60 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =       1271283.656000
+Iteration:   275    Infeasibility =        566736.827000
+Iteration:   562    Infeasibility =         91022.896000
+Iteration:   602    Objective     =     266909924.895807
+Iteration:   884    Objective     =     134474841.610467
+Iteration:  1175    Objective     =      78121626.595648
+Iteration:  1473    Objective     =      56017895.944008
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\ab4ff1bdc9344e72aa778e6af6f318ca-pulp.lp' Clone_2 (V22.1.0.0) Tue May 21 16:04:10 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 108 rows and 3854 columns.
+Reduced LP has 645 rows, 21958 columns, and 43882 nonzeros.
+Presolve time = 0.05 sec. (17.60 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =       1271283.656000
+Iteration:   275    Infeasibility =        566736.827000
+Iteration:   562    Infeasibility =         91022.896000
+Iteration:   602    Objective     =     266909924.895807
+Iteration:   884    Objective     =     134474841.610467
+Iteration:  1175    Objective     =      78121626.595648
+Iteration:  1473    Objective     =      56017895.944008
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\fb2d78aa1d9841998661c556a6b838f4-pulp.lp' Clone_2 (V22.1.0.0) Tue May 21 16:08:31 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 108 rows and 3854 columns.
+Reduced LP has 645 rows, 21958 columns, and 43882 nonzeros.
+Presolve time = 0.05 sec. (17.60 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =       1271283.656000
+Iteration:   275    Infeasibility =        566736.827000
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\729e1f42b2e64c5591946ac2e86fe3ef-pulp.lp' Clone_2 (V22.1.0.0) Tue May 21 16:08:58 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 108 rows and 3854 columns.
+Reduced LP has 645 rows, 21958 columns, and 43882 nonzeros.
+Presolve time = 0.05 sec. (17.60 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =       1271283.656000
+Iteration:   275    Infeasibility =        566736.827000
+Iteration:   562    Infeasibility =         91022.896000
+Iteration:   602    Objective     =     266909924.895807
+Iteration:   884    Objective     =     134474841.610467
+Iteration:  1175    Objective     =      78121626.595648
+Iteration:  1473    Objective     =      56017895.944008
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\25ea9c8d157a4fc2b616c09c30956eb7-pulp.lp' Clone_2 (V22.1.0.0) Tue May 21 16:44:54 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 825 rows and 3888 columns.
+Reduced LP has 645 rows, 21924 columns, and 43848 nonzeros.
+Presolve time = 0.05 sec. (19.13 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         16840.625000
+Iteration:    14    Objective     =      56036234.502778
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\50e643506eb44e9ba1e4cb2a2c69a13f-pulp.lp' Clone_2 (V22.1.0.0) Tue May 21 16:49:00 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 825 rows and 3888 columns.
+Reduced LP has 645 rows, 21924 columns, and 43848 nonzeros.
+Presolve time = 0.05 sec. (19.13 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         16840.625000
+Iteration:    14    Objective     =      56036234.502778
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\4e7bae93389f4a4c97d55a9441a9c0c5-pulp.lp' Clone_2 (V22.1.0.0) Tue May 21 16:51:08 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 825 rows and 3888 columns.
+Reduced LP has 645 rows, 21924 columns, and 43848 nonzeros.
+Presolve time = 0.03 sec. (19.13 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         16840.625000
+Iteration:    14    Objective     =      56036234.502778
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\f63e8db6bcfd4ba99a1634a6dbaefe6d-pulp.lp' Clone_2 (V22.1.0.0) Wed May 22 15:50:13 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 825 rows and 3780 columns.
+Reduced LP has 644 rows, 21315 columns, and 42630 nonzeros.
+Presolve time = 0.06 sec. (18.61 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         16337.358000
+Iteration:    14    Objective     =      54501957.664493
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\2\c824a8344ca3459f8a6dc0425f38e598-pulp.lp' Clone_2 (V22.1.1.0) Thu May 30 14:16:09 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 8798326 rows and 17457050 columns.
+All rows and columns eliminated.
+Presolve time = 15.83 sec. (7342.39 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\2\b7aaccab1dc44ae3a930e3abbe9fc0d6-pulp.lp' Clone_2 (V22.1.1.0) Fri May 31 12:44:01 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 8798326 rows and 17457050 columns.
+All rows and columns eliminated.
+Presolve time = 15.28 sec. (7342.39 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\1cbf9ad38dd54d25a4067565144a7d57-pulp.lp' Clone_2 (V22.1.1.0) Fri May 31 17:34:46 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 8798326 rows and 17457050 columns.
+All rows and columns eliminated.
+Presolve time = 16.86 sec. (7342.39 ticks)
+
+Dual simplex solved model.
+
+
+Log for '' Clone_2 (V22.1.1.0) Fri May 31 23:25:16 2024
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\308cd95e822249169770c0f002266dab-pulp.lp' Clone_2 (V22.1.1.0) Fri May 31 23:25:25 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 17282235 rows and 17457050 columns.
+All rows and columns eliminated.
+Presolve time = 14.95 sec. (9125.83 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\06fc3db726204001a5da600994601d2d-pulp.lp' Clone_2 (V22.1.0.0) Mon Jun  3 01:37:00 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 8788206 rows and 17436970 columns.
+All rows and columns eliminated.
+Presolve time = 10.25 sec. (7333.86 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\b4fa438a52a449409f6e7b3125081538-pulp.lp' Clone_2 (V22.1.1.0) Mon Jun  3 13:18:12 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 8788206 rows and 17436970 columns.
+All rows and columns eliminated.
+Presolve time = 17.64 sec. (7333.86 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\15697ad1e3694df7ac71c5135e00987f-pulp.lp' Clone_2 (V22.1.1.0) Mon Jun  3 16:51:57 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 8788206 rows and 17436970 columns.
+All rows and columns eliminated.
+Presolve time = 12.48 sec. (7333.86 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\967fac411c6347758ab6ebecdbdc8ed8-pulp.lp' Clone_2 (V22.1.1.0) Mon Jun  3 19:18:52 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 8788206 rows and 17436970 columns.
+All rows and columns eliminated.
+Presolve time = 15.69 sec. (7333.86 ticks)
+
+Dual simplex solved model.
+
+
+Log for '' Clone_2 (V22.1.1.0) Tue Jun  4 00:23:30 2024
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\db001b4968794bbb9432ece2cb49805a-pulp.lp' Clone_2 (V22.1.1.0) Tue Jun  4 00:23:39 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 17262315 rows and 17436970 columns.
+All rows and columns eliminated.
+Presolve time = 16.74 sec. (9115.27 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\ecace7c75b354beebe4f055a8dda3262-pulp.lp' Clone_2 (V22.1.1.0) Tue Jun  4 16:21:35 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 973 rows and 9280 columns.
+Reduced LP has 549 rows, 20360 columns, and 40720 nonzeros.
+Presolve time = 0.03 sec. (20.90 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =        214813.350000
+Iteration:    49    Objective     =     120860301.721227
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\97af32ac6da34651a4644ac59b235673-pulp.lp' Clone_2 (V22.1.1.0) Tue Jun  4 16:25:08 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 973 rows and 9280 columns.
+Reduced LP has 549 rows, 20360 columns, and 40720 nonzeros.
+Presolve time = 0.05 sec. (20.90 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =        214813.350000
+Iteration:    49    Objective     =     120860301.721227
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Aman\AppData\Local\Temp\2\d54a3230ff424a92981431928e1ff53d-pulp.lp' Clone_2 (V22.1.1.0) Fri Sep 27 16:58:53 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 1.70 sec. (1396.48 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Aman\AppData\Local\Temp\2\3f63d17049bb4afd83b6cc349b22d775-pulp.lp' Clone_2 (V22.1.1.0) Fri Sep 27 20:37:42 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 3132670 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.09 sec. (1712.16 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Aman\AppData\Local\Temp\2\65106de2157b416795f3d01f27047ea9-pulp.lp' Clone_2 (V22.1.1.0) Mon Sep 30 00:25:16 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 1.69 sec. (1396.48 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\52c3d5a533a04d7ea7374fdba1431817-pulp.lp' Clone_2 (V22.1.0.0) Thu Oct  3 23:04:49 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58681.005297
+Iteration:   113    Objective     =       9225915.110843
+Iteration:   259    Objective     =       6428272.864081
+Iteration:   392    Objective     =       4877771.334572
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\109be6062934447289cd521477a93423-pulp.lp' Clone_2 (V22.1.0.0) Thu Oct  3 23:40:40 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.08 sec. (1396.48 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\dbaa00866f0f488da2967e46a5a516a2-pulp.lp' Clone_2 (V22.1.0.0) Thu Oct  3 23:44:29 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.00 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58681.005297
+Iteration:   113    Objective     =       9225915.110843
+Iteration:   259    Objective     =       6428272.864081
+Iteration:   392    Objective     =       4877771.334572
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\b183b08644d14ce58503d866993a2aa7-pulp.lp' Clone_2 (V22.1.0.0) Thu Oct  3 23:44:58 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58681.005297
+Iteration:   113    Objective     =       9225915.110843
+Iteration:   259    Objective     =       6428272.864081
+Iteration:   392    Objective     =       4877771.334572
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\f23d0c775bd446128320a3f0361dd923-pulp.lp' Clone_2 (V22.1.0.0) Thu Oct  3 23:51:10 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.00 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58681.005297
+Iteration:   113    Objective     =       9225915.110843
+Iteration:   259    Objective     =       6428272.864081
+Iteration:   392    Objective     =       4877771.334572
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\8bf514dd4bfc4c9ab9a3f52c21287d55-pulp.lp' Clone_2 (V22.1.0.0) Thu Oct  3 23:53:36 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58681.005297
+Iteration:   113    Objective     =       9225915.110843
+Iteration:   259    Objective     =       6428272.864081
+Iteration:   392    Objective     =       4877771.334572
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Aman\AppData\Local\Temp\2\c074dfc53b5e44bfbced1d45d00c23ea-pulp.lp' Clone_2 (V22.1.1.0) Sat Oct  5 02:02:26 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 1.83 sec. (1396.53 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Aman\AppData\Local\Temp\2\e403691a3fb740578c40cb1ee172bb54-pulp.lp' Clone_2 (V22.1.1.0) Sat Oct  5 02:54:08 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58701.363797
+Iteration:   113    Objective     =       9183775.869556
+Iteration:   283    Objective     =       5775692.166694
+Iteration:   426    Objective     =       4627859.403062
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\8e172e2b30f7412da2093e443e0799d9-pulp.lp' Clone_2 (V22.1.0.0) Sun Oct  6 15:43:38 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1681117 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.14 sec. (1436.51 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\d70e467fa02d4f71ad1f2f2ca51ff0e4-pulp.lp' Clone_2 (V22.1.0.0) Sun Oct  6 16:00:53 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58701.363797
+Iteration:   113    Objective     =       9183775.869556
+Iteration:   283    Objective     =       5775692.166694
+Iteration:   426    Objective     =       4627859.403062
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\af07a30b7e9a4853b53223900aed6cad-pulp.lp' Clone_2 (V22.1.0.0) Sun Oct  6 16:03:51 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.03 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58701.363797
+Iteration:   113    Objective     =       9183775.869556
+Iteration:   283    Objective     =       5775692.166694
+Iteration:   426    Objective     =       4627859.403062
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\4d2c1c6974db49c790e04d181370006c-pulp.lp' Clone_2 (V22.1.0.0) Sun Oct  6 17:07:24 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58701.363797
+Iteration:   113    Objective     =       9183775.869556
+Iteration:   283    Objective     =       5775692.166694
+Iteration:   426    Objective     =       4627859.403062
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\df47f0416c234f2e8d14f8b246383d1e-pulp.lp' Clone_2 (V22.1.0.0) Mon Oct 14 12:58:35 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.00 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58701.363797
+Iteration:   113    Objective     =       9183775.869556
+Iteration:   283    Objective     =       5775692.166694
+Iteration:   426    Objective     =       4627859.403062
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\bb97202b707c422c8e81251bef3ffe47-pulp.lp' Clone_2 (V22.1.0.0) Mon Oct 14 13:00:26 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58701.363797
+Iteration:   113    Objective     =       9183775.869556
+Iteration:   283    Objective     =       5775692.166694
+Iteration:   426    Objective     =       4627859.403062
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\c90f2a59c18540639dcb0cda05263493-pulp.lp' Clone_2 (V22.1.0.0) Mon Oct 14 13:02:01 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58701.363797
+Iteration:   113    Objective     =       9183775.869556
+Iteration:   283    Objective     =       5775692.166694
+Iteration:   426    Objective     =       4627859.403062
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\fa419b90bf534077b75a978d360a10a5-pulp.lp' Clone_2 (V22.1.0.0) Mon Oct 14 13:06:11 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58701.363797
+Iteration:   113    Objective     =       9183775.869556
+Iteration:   283    Objective     =       5775692.166694
+Iteration:   426    Objective     =       4627859.403062
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\d50ddfeb0bf04683bd5b19ec7c008e05-pulp.lp' Clone_2 (V22.1.0.0) Fri Dec 20 18:29:57 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58701.363797
+Iteration:   113    Objective     =       9183775.869556
+Iteration:   283    Objective     =       5775692.166694
+Iteration:   426    Objective     =       4627859.403062
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\e50708530df1470da876f020ea82fc06-pulp.lp' Clone_2 (V22.1.0.0) Fri Dec 20 18:31:13 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58701.363797
+Iteration:   113    Objective     =       9183775.869556
+Iteration:   283    Objective     =       5775692.166694
+Iteration:   426    Objective     =       4627859.403062
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\a9e0d23526994aac986ccce49f0bd07f-pulp.lp' Clone_2 (V22.1.0.0) Fri Dec 20 18:36:18 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.01 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58701.363797
+Iteration:   113    Objective     =       9183775.869556
+Iteration:   283    Objective     =       5775692.166694
+Iteration:   426    Objective     =       4627859.403062
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\5ac0e3a5763e4d1b8f76fe39ae8aa64a-pulp.lp' Clone_2 (V22.1.0.0) Fri Dec 20 18:42:32 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+
+Iteration log . . .
+Iteration:     1    Infeasibility =         58701.363797
+Iteration:   113    Objective     =       9183775.869556
+Iteration:   283    Objective     =       5775692.166694
+Iteration:   426    Objective     =       4627859.403062
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\3bc8dd55b5f94686bbb98bfd001fb260-pulp.lp' Clone_2 (V22.1.0.0) Mon Mar 17 11:47:04 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1649982 rows and 3267054 columns.
+All rows and columns eliminated.
+Presolve time = 2.17 sec. (1403.47 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\45ae3dcf12d848e883e0718ea86ab4e8-pulp.lp' Clone_2 (V22.1.0.0) Mon Mar 17 12:20:19 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1649982 rows and 3267054 columns.
+All rows and columns eliminated.
+Presolve time = 1.92 sec. (1403.47 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\a0421d3f21204049b1456f3ce9b98c5d-pulp.lp' Clone_2 (V22.1.0.0) Wed Apr  2 16:14:22 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1649982 rows and 3267054 columns.
+All rows and columns eliminated.
+Presolve time = 1.95 sec. (1403.47 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Virat\AppData\Local\Temp\2\31587d0d01624cedbd5a1b1ffceca3df-pulp.lp' Clone_2 (V22.1.1.0) Wed May 21 23:15:56 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 1.64 sec. (1396.53 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Virat\AppData\Local\Temp\2\51cb5d9ae1e14ad5ab772ad9529adae3-pulp.lp' Clone_2 (V22.1.1.0) Thu May 22 11:06:22 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 3192409 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 3.19 sec. (1723.49 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\9c4c954bfcf04aacbc360ac7a018370d-pulp.lp' Clone_2 (V22.1.1.0) Fri May 23 16:27:19 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 1.78 sec. (1396.59 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\103435a9d6204d03a031a1962f1a3c7b-pulp.lp' Clone_2 (V22.1.1.0) Wed May 28 11:31:54 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.61 sec. (1396.59 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\80518af3364145d8ad7d44244c1eab3a-pulp.lp' Clone_2 (V22.1.1.0) Wed May 28 12:20:03 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.42 sec. (1396.59 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\54b5382935854de1a0832d9dffa068ca-pulp.lp' Clone_2 (V22.1.1.0) Wed May 28 12:21:23 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.81 sec. (1396.59 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\FCSCAD~1\AppData\Local\Temp\e864b70d6624450ba3a810a77c32beeb-pulp.lp' Clone_2 (V22.1.1.0) Fri Jul 11 12:01:23 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.11 sec. (1396.53 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\FCSCAD~1\AppData\Local\Temp\67400ba672704449a8f6f9bb39dc425d-pulp.lp' Clone_2 (V22.1.1.0) Fri Jul 11 12:17:25 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 3174078 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.80 sec. (1719.95 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\FCSCAD~1\AppData\Local\Temp\f96106a383824836966561d306e7182c-pulp.lp' Clone_2 (V22.1.1.0) Fri Jul 11 12:42:02 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1683262 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.12 sec. (1437.05 ticks)
+
+Dual simplex solved model.
+

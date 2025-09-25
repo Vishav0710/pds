@@ -1,0 +1,1601 @@
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\6\ffacbdcb39ce40a9a1ad509227b9fa9c-pulp.lp' Clone_1 (V22.1.0.0) Sun May 12 23:43:40 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 12211224 rows and 16191360 columns.
+All rows and columns eliminated.
+Presolve time = 14.14 sec. (8315.55 ticks)
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\6\ffacbdcb39ce40a9a1ad509227b9fa9c-pulp.lp' Clone_1 (V22.1.0.0) Sun May 12 23:44:06 2024
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 34.17 sec. (17183.41 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\f086ad0c41b84985864b9c2e69a3ad36-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:29:37 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (1.64 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\f086ad0c41b84985864b9c2e69a3ad36-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:29:37 2024
+
+Using devex.
+ on 1 thread...
+
+Total time on 30 threads = 0.05 sec. (194.20 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\14af95fbeb1c4d109dbe5ba849f8eadd-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:32:03 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.02 sec. (1.64 ticks)
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\14af95fbeb1c4d109dbe5ba849f8eadd-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:32:03 2024
+
+Using devex.
+
+Total time on 30 threads = 0.05 sec. (194.20 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\941af411ac7d4b09a48d0b55ae4229b1-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:34:47 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.02 sec. (1.64 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\941af411ac7d4b09a48d0b55ae4229b1-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:34:47 2024
+
+Using devex.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 0.06 sec. (194.20 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\ee477eacfff3482db96dba64e73b542a-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:38:20 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (1.64 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\ee477eacfff3482db96dba64e73b542a-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:38:20 2024
+
+Using devex.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 0.06 sec. (194.20 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\7bd828e482524501a26416cb57148950-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:39:13 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (1.64 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\7bd828e482524501a26416cb57148950-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:39:13 2024
+
+Using devex.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 0.06 sec. (194.20 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\438381ce3e14489e94c27a960e11fe94-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:40:59 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.02 sec. (1.64 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\438381ce3e14489e94c27a960e11fe94-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:40:59 2024
+
+Using devex.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 0.06 sec. (194.20 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\9d22d66fbf15428ba2a7c6d5654f004d-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:42:05 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (1.64 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\9d22d66fbf15428ba2a7c6d5654f004d-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:42:05 2024
+
+Using devex.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 0.05 sec. (194.20 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\b467ce0c2ef9409cb7ade0470fcd9a93-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:43:30 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (1.64 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\b467ce0c2ef9409cb7ade0470fcd9a93-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 11:43:30 2024
+
+Using devex.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 0.05 sec. (194.20 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\ff793ad18b9f4e6eb6bf5541785c3450-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 12:23:58 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (1.64 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\ff793ad18b9f4e6eb6bf5541785c3450-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 12:23:58 2024
+
+Using devex.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 0.06 sec. (194.20 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\5bdb23ca8c0245dfbeb9ef3b5ad7dd06-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 12:30:36 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.02 sec. (1.64 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\5bdb23ca8c0245dfbeb9ef3b5ad7dd06-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 12:30:36 2024
+
+Using devex.
+ on 1 thread...
+
+Dual simplex solved model.
+
+
+Dual simplex solved model.
+
+
+Total time on 30 threads = 0.05 sec. (99.13 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2f6f92e16de743e282da5df821cf5e2a-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 12:35:52 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 2176 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (1.64 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2f6f92e16de743e282da5df821cf5e2a-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 12:35:52 2024
+
+Using devex.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+
+Dual simplex solved model.
+
+
+Total time on 30 threads = 0.09 sec. (99.13 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\9b1fc4014c5e42ae864c5e89b1b700e1-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 12:45:37 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 4016 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.02 sec. (2.03 ticks)
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Dual simplex solved model.
+
+
+Dual simplex solved model.
+
+
+Total time on 30 threads = 0.08 sec. (100.39 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\c535315830c9430eb2b48d0934f272f2-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 12:46:14 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 4016 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.02 sec. (2.03 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\c535315830c9430eb2b48d0934f272f2-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 12:46:14 2024
+
+Using devex.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 0.06 sec. (195.37 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\b50be3d8077349a8bb5a97126eece513-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 12:47:35 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 4016 rows and 3840 columns.
+All rows and columns eliminated.
+Presolve time = 0.02 sec. (2.03 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\b50be3d8077349a8bb5a97126eece513-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 12:47:35 2024
+
+Using devex.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 0.05 sec. (195.37 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\94e618defe8649ffac21e670b7fe601b-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 16:23:18 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 4081812 rows and 8095680 columns.
+All rows and columns eliminated.
+Presolve time = 12.05 sec. (3393.85 ticks)
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\94e618defe8649ffac21e670b7fe601b-pulp.lp' Clone_1 (V22.1.0.0) Mon May 20 16:23:39 2024
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 28.44 sec. (7001.14 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\a098e8ad57a3454b837b4ca77c45520f-pulp.lp' Clone_1 (V22.1.0.0) Tue May 21 15:59:43 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 108 rows and 3854 columns.
+Reduced LP has 645 rows, 21958 columns, and 43882 nonzeros.
+Presolve time = 0.03 sec. (17.18 ticks)
+Parallel mode: using up to 29 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 21924
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (1.45 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 29
+  Rows in Factor            = 645
+  Integer space required    = 21273
+  Total non-zeros in factor = 23829
+  Total FP ops to factor    = 911457
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   4.4677601e+10   0.0000000e+00  4.17e+08  0.00e+00  8.38e+06  1.00e+00
+   1   3.8038757e+09   2.7445041e+08  3.22e+07  0.00e+00  2.30e+06  2.85e-05
+   2   1.6457808e+09   4.7607175e+08  9.60e+06  0.00e+00  1.28e+06  2.41e-05
+ Barrier aborted.
+Barrier time = 0.02 sec. (8.87 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\ab4ff1bdc9344e72aa778e6af6f318ca-pulp.lp' Clone_1 (V22.1.0.0) Tue May 21 16:04:10 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 108 rows and 3854 columns.
+Reduced LP has 645 rows, 21958 columns, and 43882 nonzeros.
+Presolve time = 0.05 sec. (17.18 ticks)
+Parallel mode: using up to 29 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 21924
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (1.45 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 29
+  Rows in Factor            = 645
+  Integer space required    = 21273
+  Total non-zeros in factor = 23829
+  Total FP ops to factor    = 911457
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   4.4677601e+10   0.0000000e+00  4.17e+08  0.00e+00  8.38e+06  1.00e+00
+   1   3.8038757e+09   2.7445041e+08  3.22e+07  0.00e+00  2.30e+06  2.85e-05
+   2   1.6457808e+09   4.7607175e+08  9.60e+06  0.00e+00  1.28e+06  2.41e-05
+ Barrier aborted.
+Barrier time = 0.03 sec. (8.87 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\fb2d78aa1d9841998661c556a6b838f4-pulp.lp' Clone_1 (V22.1.0.0) Tue May 21 16:08:31 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 108 rows and 3854 columns.
+Reduced LP has 645 rows, 21958 columns, and 43882 nonzeros.
+Presolve time = 0.03 sec. (17.18 ticks)
+Parallel mode: using up to 29 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 21924
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (1.45 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 29
+  Rows in Factor            = 645
+  Integer space required    = 21273
+  Total non-zeros in factor = 23829
+  Total FP ops to factor    = 911457
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   4.4677601e+10   0.0000000e+00  4.17e+08  0.00e+00  8.38e+06  1.00e+00
+   1   3.8038757e+09   2.7445041e+08  3.22e+07  0.00e+00  2.30e+06  2.85e-05
+Barrier time = 0.03 sec. (7.47 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\729e1f42b2e64c5591946ac2e86fe3ef-pulp.lp' Clone_1 (V22.1.0.0) Tue May 21 16:08:58 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 108 rows and 3854 columns.
+Reduced LP has 645 rows, 21958 columns, and 43882 nonzeros.
+Presolve time = 0.05 sec. (17.18 ticks)
+Parallel mode: using up to 29 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 21924
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (1.45 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 29
+  Rows in Factor            = 645
+  Integer space required    = 21273
+  Total non-zeros in factor = 23829
+  Total FP ops to factor    = 911457
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   4.4677601e+10   0.0000000e+00  4.17e+08  0.00e+00  8.38e+06  1.00e+00
+   1   3.8038757e+09   2.7445041e+08  3.22e+07  0.00e+00  2.30e+06  2.85e-05
+   2   1.6457808e+09   4.7607175e+08  9.60e+06  0.00e+00  1.28e+06  2.41e-05
+   3   9.7667687e+08   3.5835278e+08  5.14e+06  0.00e+00  7.23e+05  3.18e-05
+ Barrier aborted.
+Barrier time = 0.05 sec. (10.40 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\25ea9c8d157a4fc2b616c09c30956eb7-pulp.lp' Clone_1 (V22.1.0.0) Tue May 21 16:44:54 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 825 rows and 3888 columns.
+Reduced LP has 645 rows, 21924 columns, and 43848 nonzeros.
+Presolve time = 0.05 sec. (18.70 ticks)
+Parallel mode: using up to 29 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 21924
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (1.45 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 29
+  Rows in Factor            = 645
+  Integer space required    = 21273
+  Total non-zeros in factor = 23829
+  Total FP ops to factor    = 911457
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   4.4669417e+10   0.0000000e+00  4.29e+08  0.00e+00  8.04e+06  1.00e+00
+   1   2.7155282e+09  -2.7599706e+08  2.92e+07  0.00e+00  1.58e+06  3.31e-05
+Barrier time = 0.01 sec. (7.39 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\50e643506eb44e9ba1e4cb2a2c69a13f-pulp.lp' Clone_1 (V22.1.0.0) Tue May 21 16:49:00 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 825 rows and 3888 columns.
+Reduced LP has 645 rows, 21924 columns, and 43848 nonzeros.
+Presolve time = 0.05 sec. (18.70 ticks)
+Parallel mode: using up to 29 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 21924
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (1.45 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 29
+  Rows in Factor            = 645
+  Integer space required    = 21273
+  Total non-zeros in factor = 23829
+  Total FP ops to factor    = 911457
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   4.4669417e+10   0.0000000e+00  4.29e+08  0.00e+00  8.04e+06  1.00e+00
+   1   2.7155282e+09  -2.7599706e+08  2.92e+07  0.00e+00  1.58e+06  3.31e-05
+   2   7.4011334e+08  -1.6773167e+07  6.86e+06  0.00e+00  5.76e+05  6.72e-05
+   3   5.3883008e+08   5.7440594e+07  4.62e+06  0.00e+00  2.75e+05  6.36e-05
+ Barrier aborted.
+Barrier time = 0.05 sec. (10.35 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\4e7bae93389f4a4c97d55a9441a9c0c5-pulp.lp' Clone_1 (V22.1.0.0) Tue May 21 16:51:08 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 825 rows and 3888 columns.
+Reduced LP has 645 rows, 21924 columns, and 43848 nonzeros.
+Presolve time = 0.03 sec. (18.70 ticks)
+Parallel mode: using up to 29 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 21924
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (1.45 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 29
+  Rows in Factor            = 645
+  Integer space required    = 21273
+  Total non-zeros in factor = 23829
+  Total FP ops to factor    = 911457
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   4.4669417e+10   0.0000000e+00  4.29e+08  0.00e+00  8.04e+06  1.00e+00
+   1   2.7155282e+09  -2.7599706e+08  2.92e+07  0.00e+00  1.58e+06  3.31e-05
+ Barrier aborted.
+Barrier time = 0.03 sec. (7.32 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shivam1\AppData\Local\Temp\3\f63e8db6bcfd4ba99a1634a6dbaefe6d-pulp.lp' Clone_1 (V22.1.0.0) Wed May 22 15:50:13 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 825 rows and 3780 columns.
+Reduced LP has 644 rows, 21315 columns, and 42630 nonzeros.
+Presolve time = 0.05 sec. (18.20 ticks)
+Parallel mode: using up to 29 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 21315
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (1.42 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 29
+  Rows in Factor            = 644
+  Integer space required    = 20734
+  Total non-zeros in factor = 23149
+  Total FP ops to factor    = 860699
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   4.2984707e+10   0.0000000e+00  4.17e+08  0.00e+00  7.86e+06  1.00e+00
+   1   2.8279292e+09  -2.1821133e+08  2.99e+07  0.00e+00  1.61e+06  2.98e-05
+   2   7.2972705e+08   4.8994698e+06  6.64e+06  0.00e+00  5.84e+05  6.40e-05
+   3   5.3664772e+08   6.7360388e+07  4.53e+06  0.00e+00  2.72e+05  6.12e-05
+   4   3.5810200e+08   6.4404077e+07  2.83e+06  0.00e+00  1.29e+05  1.07e-04
+   5   2.1092089e+08   5.6760673e+07  1.48e+06  0.00e+00  5.94e+04  2.11e-04
+ Barrier aborted.
+Barrier time = 0.05 sec. (13.13 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\2\c824a8344ca3459f8a6dc0425f38e598-pulp.lp' Clone_1 (V22.1.1.0) Thu May 30 14:16:09 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 8798326 rows and 17457050 columns.
+All rows and columns eliminated.
+Presolve time = 17.38 sec. (7607.75 ticks)
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\2\c824a8344ca3459f8a6dc0425f38e598-pulp.lp' Clone_1 (V22.1.1.0) Thu May 30 14:16:42 2024
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 44.22 sec. (15164.32 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\2\b7aaccab1dc44ae3a930e3abbe9fc0d6-pulp.lp' Clone_1 (V22.1.1.0) Fri May 31 12:44:01 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 8798326 rows and 17457050 columns.
+All rows and columns eliminated.
+Presolve time = 17.27 sec. (7607.75 ticks)
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\2\b7aaccab1dc44ae3a930e3abbe9fc0d6-pulp.lp' Clone_1 (V22.1.1.0) Fri May 31 12:44:34 2024
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 45.42 sec. (15164.32 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\1cbf9ad38dd54d25a4067565144a7d57-pulp.lp' Clone_1 (V22.1.1.0) Fri May 31 17:34:46 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 8798326 rows and 17457050 columns.
+All rows and columns eliminated.
+Presolve time = 16.84 sec. (7607.75 ticks)
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\1cbf9ad38dd54d25a4067565144a7d57-pulp.lp' Clone_1 (V22.1.1.0) Fri May 31 17:35:19 2024
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 44.95 sec. (15164.32 ticks)
+
+Dual simplex solved model.
+
+
+Log for '' Clone_1 (V22.1.1.0) Fri May 31 23:25:16 2024
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\308cd95e822249169770c0f002266dab-pulp.lp' Clone_1 (V22.1.1.0) Fri May 31 23:25:25 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 17282235 rows and 17457050 columns.
+All rows and columns eliminated.
+Presolve time = 16.03 sec. (9520.64 ticks)
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\308cd95e822249169770c0f002266dab-pulp.lp' Clone_1 (V22.1.1.0) Fri May 31 23:25:59 2024
+
+Using devex.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 47.72 sec. (21422.19 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\06fc3db726204001a5da600994601d2d-pulp.lp' Clone_1 (V22.1.0.0) Mon Jun  3 01:37:00 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 8788206 rows and 17436970 columns.
+All rows and columns eliminated.
+Presolve time = 10.81 sec. (7598.91 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\06fc3db726204001a5da600994601d2d-pulp.lp' Clone_1 (V22.1.0.0) Mon Jun  3 01:37:21 2024
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 29.47 sec. (15147.01 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\b4fa438a52a449409f6e7b3125081538-pulp.lp' Clone_1 (V22.1.1.0) Mon Jun  3 13:18:12 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 8788206 rows and 17436970 columns.
+All rows and columns eliminated.
+Presolve time = 20.34 sec. (7598.91 ticks)
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\b4fa438a52a449409f6e7b3125081538-pulp.lp' Clone_1 (V22.1.1.0) Mon Jun  3 13:18:49 2024
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 50.38 sec. (15147.01 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\15697ad1e3694df7ac71c5135e00987f-pulp.lp' Clone_1 (V22.1.1.0) Mon Jun  3 16:51:57 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 8788206 rows and 17436970 columns.
+All rows and columns eliminated.
+Presolve time = 13.75 sec. (7598.91 ticks)
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\15697ad1e3694df7ac71c5135e00987f-pulp.lp' Clone_1 (V22.1.1.0) Mon Jun  3 16:52:23 2024
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 36.50 sec. (15147.01 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\967fac411c6347758ab6ebecdbdc8ed8-pulp.lp' Clone_1 (V22.1.1.0) Mon Jun  3 19:18:52 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 8788206 rows and 17436970 columns.
+All rows and columns eliminated.
+Presolve time = 18.22 sec. (7598.91 ticks)
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\967fac411c6347758ab6ebecdbdc8ed8-pulp.lp' Clone_1 (V22.1.1.0) Mon Jun  3 19:19:26 2024
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 45.23 sec. (15147.01 ticks)
+
+Dual simplex solved model.
+
+
+Log for '' Clone_1 (V22.1.1.0) Tue Jun  4 00:23:30 2024
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\db001b4968794bbb9432ece2cb49805a-pulp.lp' Clone_1 (V22.1.1.0) Tue Jun  4 00:23:39 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 17262315 rows and 17436970 columns.
+All rows and columns eliminated.
+Presolve time = 18.36 sec. (9509.63 ticks)
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\db001b4968794bbb9432ece2cb49805a-pulp.lp' Clone_1 (V22.1.1.0) Tue Jun  4 00:24:13 2024
+
+Using devex.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 46.42 sec. (21397.69 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\ecace7c75b354beebe4f055a8dda3262-pulp.lp' Clone_1 (V22.1.1.0) Tue Jun  4 16:21:35 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 973 rows and 9280 columns.
+Reduced LP has 549 rows, 20360 columns, and 40720 nonzeros.
+Presolve time = 0.05 sec. (20.42 ticks)
+Parallel mode: using up to 29 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 20360
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (1.22 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 29
+  Rows in Factor            = 549
+  Integer space required    = 19309
+  Total non-zeros in factor = 22469
+  Total FP ops to factor    = 962269
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   7.7889049e+10   0.0000000e+00  6.92e+08  0.00e+00  9.02e+06  1.00e+00
+   1   5.5910852e+09  -3.9390124e+08  5.44e+07  0.00e+00  2.90e+06  1.34e-05
+   2   2.2218965e+09   5.8174365e+07  1.94e+07  0.00e+00  1.16e+06  1.84e-05
+   3   1.5294066e+09   1.7963254e+08  1.24e+07  0.00e+00  5.36e+05  2.10e-05
+   4   1.1763191e+09   1.3762257e+08  9.39e+06  0.00e+00  2.78e+05  3.31e-05
+   5   9.4710179e+08   1.0259386e+08  7.44e+06  0.00e+00  1.32e+05  5.49e-05
+ Barrier aborted.
+Barrier time = 0.06 sec. (12.28 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Mahesh\AppData\Local\Temp\97af32ac6da34651a4644ac59b235673-pulp.lp' Clone_1 (V22.1.1.0) Tue Jun  4 16:25:08 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 973 rows and 9280 columns.
+Reduced LP has 549 rows, 20360 columns, and 40720 nonzeros.
+Presolve time = 0.03 sec. (20.42 ticks)
+Parallel mode: using up to 29 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 20360
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (1.22 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 29
+  Rows in Factor            = 549
+  Integer space required    = 19309
+  Total non-zeros in factor = 22469
+  Total FP ops to factor    = 962269
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   7.7889049e+10   0.0000000e+00  6.92e+08  0.00e+00  9.02e+06  1.00e+00
+   1   5.5910852e+09  -3.9390124e+08  5.44e+07  0.00e+00  2.90e+06  1.34e-05
+   2   2.2218965e+09   5.8174365e+07  1.94e+07  0.00e+00  1.16e+06  1.84e-05
+   3   1.5294066e+09   1.7963254e+08  1.24e+07  0.00e+00  5.36e+05  2.10e-05
+   4   1.1763191e+09   1.3762257e+08  9.39e+06  0.00e+00  2.78e+05  3.31e-05
+   5   9.4710179e+08   1.0259386e+08  7.44e+06  0.00e+00  1.32e+05  5.49e-05
+   6   5.2386778e+08   8.8656106e+07  3.83e+06  0.00e+00  6.59e+04  1.07e-04
+Barrier time = 0.03 sec. (13.79 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Aman\AppData\Local\Temp\2\d54a3230ff424a92981431928e1ff53d-pulp.lp' Clone_1 (V22.1.1.0) Fri Sep 27 16:58:53 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.28 sec. (1445.95 ticks)
+
+Log for 'C:\Users\Aman\AppData\Local\Temp\2\d54a3230ff424a92981431928e1ff53d-pulp.lp' Clone_1 (V22.1.1.0) Fri Sep 27 16:58:57 2024
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 5.98 sec. (3009.86 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Aman\AppData\Local\Temp\2\3f63d17049bb4afd83b6cc349b22d775-pulp.lp' Clone_1 (V22.1.1.0) Fri Sep 27 20:37:42 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 3132670 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.77 sec. (1784.38 ticks)
+
+Log for 'C:\Users\Aman\AppData\Local\Temp\2\3f63d17049bb4afd83b6cc349b22d775-pulp.lp' Clone_1 (V22.1.1.0) Fri Sep 27 20:37:47 2024
+
+Using devex.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 7.75 sec. (4115.64 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Aman\AppData\Local\Temp\2\65106de2157b416795f3d01f27047ea9-pulp.lp' Clone_1 (V22.1.1.0) Mon Sep 30 00:25:16 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.23 sec. (1445.95 ticks)
+
+Log for 'C:\Users\Aman\AppData\Local\Temp\2\65106de2157b416795f3d01f27047ea9-pulp.lp' Clone_1 (V22.1.1.0) Mon Sep 30 00:25:20 2024
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 5.86 sec. (3009.86 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\52c3d5a533a04d7ea7374fdba1431817-pulp.lp' Clone_1 (V22.1.0.0) Thu Oct  3 23:04:49 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279606e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5111983e+08   1.7683115e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945201e+08   6.6498701e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+   3   1.1622388e+08   6.0296552e+06  2.22e+06  0.00e+00  4.20e+04  1.11e-04
+   4   6.7326455e+07   5.3085390e+06  1.25e+06  0.00e+00  1.92e+04  2.12e-04
+ Barrier aborted.
+Barrier time = 0.05 sec. (3.92 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\109be6062934447289cd521477a93423-pulp.lp' Clone_1 (V22.1.0.0) Thu Oct  3 23:40:40 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.47 sec. (1445.95 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\109be6062934447289cd521477a93423-pulp.lp' Clone_1 (V22.1.0.0) Thu Oct  3 23:40:44 2024
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 6.45 sec. (3009.86 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\dbaa00866f0f488da2967e46a5a516a2-pulp.lp' Clone_1 (V22.1.0.0) Thu Oct  3 23:44:29 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279606e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5111983e+08   1.7683115e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945201e+08   6.6498701e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+   3   1.1622388e+08   6.0296552e+06  2.22e+06  0.00e+00  4.20e+04  1.11e-04
+   4   6.7326455e+07   5.3085390e+06  1.25e+06  0.00e+00  1.92e+04  2.12e-04
+   5   3.9201085e+07   5.1990028e+06  6.86e+05  0.00e+00  1.23e+04  3.19e-04
+   6   2.0465575e+07   5.1386528e+06  3.09e+05  0.00e+00  6.08e+03  5.77e-04
+ Barrier aborted.
+Barrier time = 0.06 sec. (4.92 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\b183b08644d14ce58503d866993a2aa7-pulp.lp' Clone_1 (V22.1.0.0) Thu Oct  3 23:44:58 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.02 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279606e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5111983e+08   1.7683115e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945201e+08   6.6498701e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+ Barrier aborted.
+Barrier time = 0.03 sec. (2.94 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\f23d0c775bd446128320a3f0361dd923-pulp.lp' Clone_1 (V22.1.0.0) Thu Oct  3 23:51:10 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279606e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5111983e+08   1.7683115e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945201e+08   6.6498701e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+   3   1.1622388e+08   6.0296552e+06  2.22e+06  0.00e+00  4.20e+04  1.11e-04
+ Barrier aborted.
+Barrier time = 0.03 sec. (3.43 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\8bf514dd4bfc4c9ab9a3f52c21287d55-pulp.lp' Clone_1 (V22.1.0.0) Thu Oct  3 23:53:36 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279606e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5111983e+08   1.7683115e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945201e+08   6.6498701e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+ Barrier aborted.
+Barrier time = 0.03 sec. (2.94 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Aman\AppData\Local\Temp\2\c074dfc53b5e44bfbced1d45d00c23ea-pulp.lp' Clone_1 (V22.1.1.0) Sat Oct  5 02:02:26 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.38 sec. (1446.00 ticks)
+
+Log for 'C:\Users\Aman\AppData\Local\Temp\2\c074dfc53b5e44bfbced1d45d00c23ea-pulp.lp' Clone_1 (V22.1.1.0) Sat Oct  5 02:02:31 2024
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 6.16 sec. (3009.89 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Aman\AppData\Local\Temp\2\e403691a3fb740578c40cb1ee172bb54-pulp.lp' Clone_1 (V22.1.1.0) Sat Oct  5 02:54:08 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.03 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279326e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5110153e+08   1.7684584e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945890e+08   6.6524080e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+Barrier time = 0.03 sec. (2.96 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\8e172e2b30f7412da2093e443e0799d9-pulp.lp' Clone_1 (V22.1.0.0) Sun Oct  6 15:43:38 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1681117 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.45 sec. (1486.58 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\8e172e2b30f7412da2093e443e0799d9-pulp.lp' Clone_1 (V22.1.0.0) Sun Oct  6 15:43:42 2024
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 6.13 sec. (3070.62 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\d70e467fa02d4f71ad1f2f2ca51ff0e4-pulp.lp' Clone_1 (V22.1.0.0) Sun Oct  6 16:00:53 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279326e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5110153e+08   1.7684584e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945890e+08   6.6524080e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+   3   1.1624937e+08   6.0304231e+06  2.23e+06  0.00e+00  4.20e+04  1.11e-04
+ Barrier aborted.
+Barrier time = 0.03 sec. (3.43 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\af07a30b7e9a4853b53223900aed6cad-pulp.lp' Clone_1 (V22.1.0.0) Sun Oct  6 16:03:51 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.03 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279326e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5110153e+08   1.7684584e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945890e+08   6.6524080e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+   3   1.1624937e+08   6.0304231e+06  2.23e+06  0.00e+00  4.20e+04  1.11e-04
+   4   6.7358899e+07   5.3079836e+06  1.25e+06  0.00e+00  1.92e+04  2.12e-04
+   5   3.9132196e+07   5.1953408e+06  6.84e+05  0.00e+00  1.21e+04  3.22e-04
+   6   2.0462118e+07   5.1308156e+06  3.09e+05  0.00e+00  6.02e+03  5.80e-04
+   7   1.2914931e+07   4.9472957e+06  1.60e+05  0.00e+00  2.95e+03  1.10e-03
+   8   8.0358605e+06   4.7805256e+06  6.62e+04  0.00e+00  1.49e+03  2.05e-03
+   9   6.6459012e+06   4.6756398e+06  3.94e+04  0.00e+00  6.25e+02  4.63e-03
+  10   5.7545624e+06   4.6471773e+06  2.24e+04  0.00e+00  4.44e+02  6.15e-03
+  11   5.0243958e+06   4.6167676e+06  8.53e+03  0.00e+00  2.52e+02  1.05e-02
+  12   4.6563545e+06   4.5807790e+06  1.75e+03  0.00e+00  8.94e+01  3.00e-02
+  13   4.5879611e+06   4.5642193e+06  5.03e+02  0.00e+00  1.65e+01  1.99e-01
+  14   4.5636076e+06   4.5620477e+06  7.47e+01  0.00e+00  9.13e+00  3.67e-01
+  15   4.5591414e+06   4.5593029e+06  1.56e+00  0.00e+00  7.81e-01  4.55e+00
+  16   4.5590365e+06   4.5590363e+06  1.14e-02  0.00e+00  1.74e-03  5.52e+03
+  17   4.5590355e+06   4.5590355e+06  1.63e-06  0.00e+00  2.42e-07  4.51e+07
+  18   4.5590355e+06   4.5590355e+06  2.95e-08  0.00e+00  9.22e-11  3.91e+11
+Barrier time = 0.16 sec. (10.93 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\af07a30b7e9a4853b53223900aed6cad-pulp.lp' Clone_1 (V22.1.0.0) Sun Oct  6 16:03:51 2024
+
+
+Primal crossover.
+  Primal:  Fixed no variables.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Dual crossover.
+  Dual:  Fixed no variables.
+  Dual:  Fixed no variables.
+  Primal:  Fixed no variables.
+
+Dual simplex solved model.
+
+
+Dual simplex solved model.
+
+Total crossover time = 0.05 sec. (2.53 ticks)
+
+Total time on 30 threads = 0.28 sec. (116.00 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\4d2c1c6974db49c790e04d181370006c-pulp.lp' Clone_1 (V22.1.0.0) Sun Oct  6 17:07:24 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279326e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5110153e+08   1.7684584e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945890e+08   6.6524080e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+   3   1.1624937e+08   6.0304231e+06  2.23e+06  0.00e+00  4.20e+04  1.11e-04
+   4   6.7358899e+07   5.3079836e+06  1.25e+06  0.00e+00  1.92e+04  2.12e-04
+   5   3.9132196e+07   5.1953408e+06  6.84e+05  0.00e+00  1.21e+04  3.22e-04
+   6   2.0462118e+07   5.1308156e+06  3.09e+05  0.00e+00  6.02e+03  5.80e-04
+   7   1.2914931e+07   4.9472957e+06  1.60e+05  0.00e+00  2.95e+03  1.10e-03
+   8   8.0358605e+06   4.7805256e+06  6.62e+04  0.00e+00  1.49e+03  2.05e-03
+   9   6.6459012e+06   4.6756398e+06  3.94e+04  0.00e+00  6.25e+02  4.63e-03
+  10   5.7545624e+06   4.6471773e+06  2.24e+04  0.00e+00  4.44e+02  6.15e-03
+  11   5.0243958e+06   4.6167676e+06  8.53e+03  0.00e+00  2.52e+02  1.05e-02
+  12   4.6563545e+06   4.5807790e+06  1.75e+03  0.00e+00  8.94e+01  3.00e-02
+  13   4.5879611e+06   4.5642193e+06  5.03e+02  0.00e+00  1.65e+01  1.99e-01
+  14   4.5636076e+06   4.5620477e+06  7.47e+01  0.00e+00  9.13e+00  3.67e-01
+  15   4.5591414e+06   4.5593029e+06  1.56e+00  0.00e+00  7.81e-01  4.55e+00
+  16   4.5590365e+06   4.5590363e+06  1.14e-02  0.00e+00  1.74e-03  5.52e+03
+  17   4.5590355e+06   4.5590355e+06  1.63e-06  0.00e+00  2.42e-07  4.51e+07
+  18   4.5590355e+06   4.5590355e+06  2.95e-08  0.00e+00  9.22e-11  3.91e+11
+Barrier time = 0.17 sec. (10.93 ticks)
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\4d2c1c6974db49c790e04d181370006c-pulp.lp' Clone_1 (V22.1.0.0) Sun Oct  6 17:07:24 2024
+
+
+Primal crossover.
+  Primal:  Fixed no variables.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Dual crossover.
+  Dual:  Fixed no variables.
+  Dual:  Fixed no variables.
+  Primal:  Fixed no variables.
+
+Dual simplex solved model.
+
+
+Dual simplex solved model.
+
+Total crossover time = 0.03 sec. (2.46 ticks)
+
+Total time on 30 threads = 0.23 sec. (115.94 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\df47f0416c234f2e8d14f8b246383d1e-pulp.lp' Clone_1 (V22.1.0.0) Mon Oct 14 12:58:35 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.01 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279326e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5110153e+08   1.7684584e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945890e+08   6.6524080e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+ Barrier aborted.
+Barrier time = 0.03 sec. (2.94 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\bb97202b707c422c8e81251bef3ffe47-pulp.lp' Clone_1 (V22.1.0.0) Mon Oct 14 13:00:26 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279326e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5110153e+08   1.7684584e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945890e+08   6.6524080e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+   3   1.1624937e+08   6.0304231e+06  2.23e+06  0.00e+00  4.20e+04  1.11e-04
+   4   6.7358899e+07   5.3079836e+06  1.25e+06  0.00e+00  1.92e+04  2.12e-04
+ Barrier aborted.
+Barrier time = 0.05 sec. (3.92 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\c90f2a59c18540639dcb0cda05263493-pulp.lp' Clone_1 (V22.1.0.0) Mon Oct 14 13:02:01 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.03 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279326e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5110153e+08   1.7684584e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+Barrier time = 0.02 sec. (2.48 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\fa419b90bf534077b75a978d360a10a5-pulp.lp' Clone_1 (V22.1.0.0) Mon Oct 14 13:06:11 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.03 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279326e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5110153e+08   1.7684584e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945890e+08   6.6524080e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+ Barrier aborted.
+Barrier time = 0.01 sec. (2.94 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\d50ddfeb0bf04683bd5b19ec7c008e05-pulp.lp' Clone_1 (V22.1.0.0) Fri Dec 20 18:29:57 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.03 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279326e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5110153e+08   1.7684584e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945890e+08   6.6524080e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+   3   1.1624937e+08   6.0304231e+06  2.23e+06  0.00e+00  4.20e+04  1.11e-04
+ Barrier aborted.
+Barrier time = 0.03 sec. (3.43 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\e50708530df1470da876f020ea82fc06-pulp.lp' Clone_1 (V22.1.0.0) Fri Dec 20 18:31:13 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279326e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5110153e+08   1.7684584e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945890e+08   6.6524080e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+   3   1.1624937e+08   6.0304231e+06  2.23e+06  0.00e+00  4.20e+04  1.11e-04
+ Barrier aborted.
+Barrier time = 0.03 sec. (3.43 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\a9e0d23526994aac986ccce49f0bd07f-pulp.lp' Clone_1 (V22.1.0.0) Fri Dec 20 18:36:18 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.02 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279326e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5110153e+08   1.7684584e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945890e+08   6.6524080e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+ Barrier aborted.
+Barrier time = 0.03 sec. (2.94 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Shallu\AppData\Local\Temp\2\5ac0e3a5763e4d1b8f76fe39ae8aa64a-pulp.lp' Clone_1 (V22.1.0.0) Fri Dec 20 18:42:32 2024
+
+Tried aggregator 1 time.
+LP Presolve eliminated 442 rows and 0 columns.
+Reduced LP has 266 rows, 6120 columns, and 16428 nonzeros.
+Presolve time = 0.03 sec. (6.78 ticks)
+Parallel mode: using up to 30 threads for barrier.
+Number of nonzeros in lower triangle of A*A' = 10368
+Using Approximate Minimum Degree ordering
+Total time for automatic ordering = 0.00 sec. (0.47 ticks)
+Summary statistics for Cholesky factor:
+  Threads                   = 30
+  Rows in Factor            = 266
+  Integer space required    = 6722
+  Total non-zeros in factor = 14186
+  Total FP ops to factor    = 978586
+ Itn      Primal Obj        Dual Obj  Prim Inf Upper Inf  Dual Inf Inf Ratio
+   0   2.4279326e+09   0.0000000e+00  4.88e+07  0.00e+00  1.10e+06  1.00e+00
+   1   8.5110153e+08   1.7684584e+07  1.68e+07  0.00e+00  3.16e+05  1.61e-05
+   2   1.8945890e+08   6.6524080e+06  3.70e+06  0.00e+00  8.82e+04  6.81e-05
+Barrier time = 0.03 sec. (2.98 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\3bc8dd55b5f94686bbb98bfd001fb260-pulp.lp' Clone_1 (V22.1.0.0) Mon Mar 17 11:47:04 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1649982 rows and 3267054 columns.
+All rows and columns eliminated.
+Presolve time = 2.53 sec. (1453.18 ticks)
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\3bc8dd55b5f94686bbb98bfd001fb260-pulp.lp' Clone_1 (V22.1.0.0) Mon Mar 17 11:47:08 2025
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 6.52 sec. (3023.91 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\45ae3dcf12d848e883e0718ea86ab4e8-pulp.lp' Clone_1 (V22.1.0.0) Mon Mar 17 12:20:19 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1649982 rows and 3267054 columns.
+All rows and columns eliminated.
+Presolve time = 2.58 sec. (1453.18 ticks)
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\45ae3dcf12d848e883e0718ea86ab4e8-pulp.lp' Clone_1 (V22.1.0.0) Mon Mar 17 12:20:24 2025
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 7.08 sec. (3023.91 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\a0421d3f21204049b1456f3ce9b98c5d-pulp.lp' Clone_1 (V22.1.0.0) Wed Apr  2 16:14:22 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1649982 rows and 3267054 columns.
+All rows and columns eliminated.
+Presolve time = 2.53 sec. (1453.18 ticks)
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\a0421d3f21204049b1456f3ce9b98c5d-pulp.lp' Clone_1 (V22.1.0.0) Wed Apr  2 16:14:27 2025
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 6.59 sec. (3023.91 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Virat\AppData\Local\Temp\2\31587d0d01624cedbd5a1b1ffceca3df-pulp.lp' Clone_1 (V22.1.1.0) Wed May 21 23:15:56 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.19 sec. (1446.00 ticks)
+
+Log for 'C:\Users\Virat\AppData\Local\Temp\2\31587d0d01624cedbd5a1b1ffceca3df-pulp.lp' Clone_1 (V22.1.1.0) Wed May 21 23:16:00 2025
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 5.86 sec. (3009.89 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\Virat\AppData\Local\Temp\2\51cb5d9ae1e14ad5ab772ad9529adae3-pulp.lp' Clone_1 (V22.1.1.0) Thu May 22 11:06:22 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 3192409 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 3.45 sec. (1796.61 ticks)
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Log for 'C:\Users\Virat\AppData\Local\Temp\2\51cb5d9ae1e14ad5ab772ad9529adae3-pulp.lp' Clone_1 (V22.1.1.0) Thu May 22 11:06:29 2025
+
+Using devex.
+
+Total time on 30 threads = 9.02 sec. (4153.29 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\9c4c954bfcf04aacbc360ac7a018370d-pulp.lp' Clone_1 (V22.1.1.0) Fri May 23 16:27:19 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.34 sec. (1446.06 ticks)
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\9c4c954bfcf04aacbc360ac7a018370d-pulp.lp' Clone_1 (V22.1.1.0) Fri May 23 16:27:23 2025
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 6.30 sec. (3009.98 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\103435a9d6204d03a031a1962f1a3c7b-pulp.lp' Clone_1 (V22.1.1.0) Wed May 28 11:31:54 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 3.05 sec. (1446.06 ticks)
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\103435a9d6204d03a031a1962f1a3c7b-pulp.lp' Clone_1 (V22.1.1.0) Wed May 28 11:32:00 2025
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 7.88 sec. (3009.98 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\80518af3364145d8ad7d44244c1eab3a-pulp.lp' Clone_1 (V22.1.1.0) Wed May 28 12:20:03 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.84 sec. (1446.06 ticks)
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\80518af3364145d8ad7d44244c1eab3a-pulp.lp' Clone_1 (V22.1.1.0) Wed May 28 12:20:08 2025
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 7.20 sec. (3009.98 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\54b5382935854de1a0832d9dffa068ca-pulp.lp' Clone_1 (V22.1.1.0) Wed May 28 12:21:23 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.98 sec. (1446.06 ticks)
+
+Log for 'C:\Users\ADMINI~1\AppData\Local\Temp\54b5382935854de1a0832d9dffa068ca-pulp.lp' Clone_1 (V22.1.1.0) Wed May 28 12:21:29 2025
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 7.88 sec. (3009.98 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\FCSCAD~1\AppData\Local\Temp\e864b70d6624450ba3a810a77c32beeb-pulp.lp' Clone_1 (V22.1.1.0) Fri Jul 11 12:01:23 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1641854 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.28 sec. (1446.00 ticks)
+
+Log for 'C:\Users\FCSCAD~1\AppData\Local\Temp\e864b70d6624450ba3a810a77c32beeb-pulp.lp' Clone_1 (V22.1.1.0) Fri Jul 11 12:01:27 2025
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 5.20 sec. (3009.89 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\FCSCAD~1\AppData\Local\Temp\67400ba672704449a8f6f9bb39dc425d-pulp.lp' Clone_1 (V22.1.1.0) Fri Jul 11 12:17:25 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 3174078 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.95 sec. (1792.80 ticks)
+
+Log for 'C:\Users\FCSCAD~1\AppData\Local\Temp\67400ba672704449a8f6f9bb39dc425d-pulp.lp' Clone_1 (V22.1.1.0) Fri Jul 11 12:17:30 2025
+
+Using devex.
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 7.41 sec. (4141.67 ticks)
+
+Dual simplex solved model.
+
+
+Log for 'C:\Users\FCSCAD~1\AppData\Local\Temp\f96106a383824836966561d306e7182c-pulp.lp' Clone_1 (V22.1.1.0) Fri Jul 11 12:42:02 2025
+
+Tried aggregator 1 time.
+LP Presolve eliminated 1683262 rows and 3250800 columns.
+All rows and columns eliminated.
+Presolve time = 2.39 sec. (1487.15 ticks)
+
+Log for 'C:\Users\FCSCAD~1\AppData\Local\Temp\f96106a383824836966561d306e7182c-pulp.lp' Clone_1 (V22.1.1.0) Fri Jul 11 12:42:06 2025
+
+Parallel mode: deterministic, using up to 30 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting primal Simplex on 1 thread...
+
+Total time on 30 threads = 5.42 sec. (3072.10 ticks)
+
+Dual simplex solved model.
+

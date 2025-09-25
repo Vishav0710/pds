@@ -1,0 +1,29 @@
+[2025-05-20 15:28:20] User -> District added ->admin@pds| Requested JSON -> {"name":"demo"}
+[2025-05-20 15:28:37] User -> District Name Edit->admin@pds| Requested  JSON -> {"name":"Demon","uid":"'682c523ca2691'"}
+[2025-05-20 15:33:44] User -> District Name Edit->admin@pds| Requested  JSON -> {"name":"Demo","uid":"'682c523ca2691'"}
+[2025-05-20 15:34:03] User -> District Name Edit->admin@pds| Requested  JSON -> {"name":"Demon","uid":"'682c523ca2691'"}
+[2025-05-20 21:20:21] User -> District Name Edit->admin@pds| Requested  JSON -> {"name":"Demo","uid":"'682c523ca2691'"}
+[2025-05-20 21:24:21] User -> District Name Edit->admin@pds| Requested  JSON -> {"name":"Demon","uid":"'682c523ca2691'"}
+[2025-05-20 21:30:50] User -> District Name Edit->admin@pds| Requested  JSON -> {"name":"Demon","uid":"'682c523ca2691'"}
+[2025-05-20 21:31:23] User -> District Name Edit->admin@pds| Requested  JSON -> {"name":"Demo","uid":"'682c523ca2691'"}
+[2025-05-20 21:31:37] User -> District Name Edit->admin@pds| Requested  JSON -> {"name":"Demon","uid":"'682c523ca2691'"}
+[2025-05-20 21:31:53] User -> District deleted -> admin@pds| Requested JSON -> {"uid":"682c523ca2691"} | Demon
+[2025-05-20 21:32:47] User -> District added ->admin@pds| Requested JSON -> {"name":"demo"}
+[2025-05-20 21:32:52] User -> District deleted -> admin@pds| Requested JSON -> {"uid":"682ca7a71ca65"} | Demo
+[2025-05-20 21:34:22] User -> District deleted -> admin@pds| Requested JSON -> {"uid":"682ca7a71ca65"} | 
+[2025-05-20 21:46:49] User -> District added ->admin@pds| Requested JSON -> {"name":"shashi"}
+[2025-05-20 21:47:14] User -> District added ->admin@pds| Requested JSON -> {"name":"SHashiranjan"}
+[2025-05-20 21:47:52] User -> District Name Edit->admin@pds| Requested  JSON -> {"name":"Shashitre","uid":"'682caaf1259e4'"}
+[2025-05-20 21:48:19] User -> District deleted -> admin@pds| Requested JSON -> {"uid":"682caaf1259e4"} | Shashitre
+[2025-05-20 21:48:27] User -> District deleted -> admin@pds| Requested JSON -> {"uid":"682cab0a9fb57"} | Shashiranjan
+[2025-05-20 21:50:02] User -> District added ->admin@pds| Requested JSON -> {"name":"shashi"}
+[2025-05-20 21:51:36] User -> District deleted -> admin@pds| Requested JSON -> {"uid":"682cabb2e0c85"} | Shashi
+[2025-05-20 22:05:37] User -> Block User ->admin@pds| Requested JSON -> {"uid":"66fa119b04d86"} | Bageshwar@pds
+[2025-05-20 22:07:15] User -> Verify User ->admin@pds| Requested JSON -> {"uid":"66fa119b04d86"} | Bageshwar@pds
+[2025-05-20 22:08:02] User -> User Add ->admin@pds| Requested JSON -> {"newusername":"Demo@pds","district":"admin","newpassword":"Demo"} | Demo@pds
+[2025-05-20 22:08:47] User -> Block User ->admin@pds| Requested JSON -> {"uid":"682cafeab8f4f"} | Demo@pds
+[2025-05-20 22:12:45] User -> Delete User ->admin@pds| Requested JSON -> {"uid":"682cafeab8f4f"} | Demo@pds
+[2025-05-20 22:21:51] User -> Warehouse added ->admin@pds| Requested JSON -> {"name":"MODI","type":"motorable","latitude":"30.369045","storage":"2600","district":"Almora","id":"42454","warehousetype":"bg","longitude":"80.8794"}
+[2025-05-20 22:22:07] User -> Warehouse InActive -> admin@pds| Modi
+[2025-05-20 22:22:35] User -> Warehouse Edit->admin@pds| Requested JSON -> {"name":"Modi_Yogi","uniqueid":"WH_682cb327d99c","active":"0","type":"motorable","latitude":"30.369045","storage":"2600","district":"Almora","id":"42454","warehousetype":"bg","longitude":"80.8794"}
+[2025-05-20 22:22:50] User -> Warehouse deleted -> admin@pds| Requested JSON -> {"uid":"WH_682cb327d99c"} | Modi_yogi
